@@ -124,11 +124,12 @@
     <p>Para criar o banco de dados e carregar a estrutura e os registros de exemplo:</p>
 </div>
 
-1. Instale o MySQL Server 8.0 ou uma versão compatível e o MySQL Workbench.
-2. Abra o MySQL Workbench e conecte-se ao servidor.
-3. Abra o arquivo [`cidade_inteligente_enchentes.sql`](cidade_inteligente_enchentes.sql).
-4. Execute o script completo.
-5. Confira as tabelas e os registros com as consultas abaixo.
+<div align="center">
+1. Instale o MySQL Server 8.0 ou uma versão compatível e o MySQL Workbench.<br>
+2. Abra o MySQL Workbench e conecte-se ao servidor.<br>
+3. Abra o arquivo cidade_inteligente_enchentes.sql.<br>
+4. Execute o script completo.<br>
+5. Confira as tabelas e os registros com as consultas abaixo.<br><br>
 
 ```sql
 USE cidade_inteligente_enchentes;
@@ -148,6 +149,7 @@ Para consultar o histórico de uma região, utilize a procedure:
 ```sql
 CALL sp_historico_regiao('Centro Histórico');
 ```
+</div>
 
 ---
 
@@ -174,10 +176,10 @@ CALL sp_historico_regiao('Centro Histórico');
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=8000&pause=1500&startDelay=0&color=00A896&center=true&vCenter=true&width=850&lines=%F0%9F%91%A5+Integrantes+da+Equipe" />
 </div>
 <div align="center">
+    <p>👨🏼‍💻 <strong>Pedro Henrique Prandwiski Borges</strong></p>
     <p>👨🏻‍💻 <strong>Gabriel de Araujo Torres</strong></p>
     <p>👨🏻‍💻 <strong>Gabriel Martins Mandelli</strong></p>
     <p>👨🏻‍💻 <strong>Gabriel Pereira Dias</strong></p>
-    <p>👨🏻‍💻 <strong>Pedro Henrique Prandwiski Borges</strong></p>
 </div>
 
 ---
@@ -192,20 +194,6 @@ CALL sp_historico_regiao('Centro Histórico');
     <p>O registro detalhado dessas atividades está disponível no <a href="Relato_Individual_Pedro_Henrique.docx">relato individual</a>.</p>
 </div>
 
----
-
-<div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=8000&pause=1500&startDelay=0&color=00A896&center=true&vCenter=true&width=750&lines=%F0%9F%8F%AB+Contexto+Acad%C3%AAmico" />
-</div>
-<div align="center">
-    <p><strong>Instituição:</strong> SENAI – Escola SENAI A. Jacob Lafer</p>
-    <p><strong>Curso:</strong> Técnico em Desenvolvimento de Sistemas</p>
-    <p><strong>Unidade Curricular:</strong> Banco de Dados</p>
-    <p><strong>Docente:</strong> Paulo Cesar de Camargo</p>
-    <p><strong>Local:</strong> Santo André – SP</p>
-    <p><strong>Ano:</strong> 2026</p>
-</div>
 <div align="center">
     <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00A896,100:063B4C&animation=fadeIn" width="100%" />
-    <p><strong>🌎 Tecnologia e informação também fazem parte da prevenção.</strong></p>
 </div>
